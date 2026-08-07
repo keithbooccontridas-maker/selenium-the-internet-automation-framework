@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium Automation Framework" parallel="tests" thread-count="1" verbose="2">
+
+    <listeners>
+        <listener class-name="com.keithcontridas.listener.TestListener"/>
+    </listeners>
+
+    <!-- All Tests -->
+    <test name="All Tests">
+        <classes>
+            <class name="com.keithcontridas.tests.LoginTests"/>
+            <class name="com.keithcontridas.tests.DropdownTests"/>
+            <class name="com.keithcontridas.tests.AlertsTests"/>
+        </classes>
+    </test>
+
+</suite>
+
